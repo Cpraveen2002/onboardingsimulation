@@ -21,7 +21,7 @@ export const Cases = () => {
             </div>
           </div>
           <div className='grid grid-cols-2 gap-2 lg:grid-cols-2 xl:grid-cols-2 px-2 py-2'>
-               <div className='rounded-md shadow-md px-4 py-8 flex items-center justify-between'>
+               <div className='rounded-md border-2 broder-gray-30 shadow-sm px-4 py-8 flex items-center justify-between'>
                     <div>
                         <p className='font-bold text-gray-500'>
                             FF-9281
@@ -46,7 +46,7 @@ export const Cases = () => {
                             <p className='text-white bg-red-500 rounded-full px-4 py-1'>
                                 Exception
                             </p>
-                            <p className='font-semibold  rounded-full shadow-lg px-4 py-1'>
+                            <p className='font-semibold  rounded-full shadow-sm border-2 border-gray-30 px-4 py-1'>
                                 2h 15m
                             </p>
                         </div>
@@ -55,7 +55,7 @@ export const Cases = () => {
                         </p>
                     </div>
                </div>
-               <div className='rounded-md shadow-md px-4 py-8 flex items-center justify-between'>
+               <div className='rounded-md border-2 broder-gray-30 shadow-sm px-4 py-8 flex items-center justify-between'>
                     <div>
                         <p className='font-bold text-gray-500'>
                             FF-9281
@@ -78,7 +78,7 @@ export const Cases = () => {
                     <div className='flex flex-col gap-3 items-end'>
                         <div className='flex gap-2'>
                           
-                            <p className='font-semibold  rounded-full shadow-lg px-4 py-1'>
+                            <p className='font-semibold  rounded-full shadow-sm border-2 border-gray-30 px-4 py-1'>
                                 2h 15m
                             </p>
                         </div>
@@ -87,7 +87,7 @@ export const Cases = () => {
                         </p>
                     </div>
                </div>
-                <div className='rounded-md shadow-md px-4 py-8 flex items-center justify-between'>
+                <div className='rounded-md border-2 broder-gray-30 shadow-sm px-4 py-8 flex items-center justify-between'>
                     <div>
                         <p className='font-bold text-gray-500'>
                             FF-9281
@@ -112,7 +112,7 @@ export const Cases = () => {
                             <p className='text-white bg-red-500 rounded-full px-4 py-1'>
                                 Exception
                             </p>
-                            <p className='font-semibold  rounded-full shadow-lg px-4 py-1'>
+                            <p className='font-semibold  rounded-full shadow-sm border-2 border-gray-30 px-4 py-1'>
                                 2h 15m
                             </p>
                         </div>
@@ -121,7 +121,7 @@ export const Cases = () => {
                         </p>
                     </div>
                </div>
-                <div className='rounded-md shadow-md px-4 py-8 flex items-center justify-between'>
+                <div className='rounded-md border-2 broder-gray-30 shadow-sm px-4 py-8 flex items-center justify-between'>
                     <div>
                         <p className='font-bold text-gray-500'>
                             FF-9281
@@ -144,7 +144,7 @@ export const Cases = () => {
                     <div className='flex flex-col gap-3 items-end'>
                         <div className='flex gap-2'>
                             
-                            <p className='font-semibold  rounded-full shadow-lg px-4 py-1'>
+                            <p className='font-semibold  rounded-full shadow-sm border-2 border-gray-30 px-4 py-1'>
                                 2h 15m
                             </p>
                         </div>
@@ -153,7 +153,7 @@ export const Cases = () => {
                         </p>
                     </div>
                </div>
-                <div className='rounded-md shadow-md px-4 py-8 flex items-center justify-between'>
+                <div className='rounded-md border-2 broder-gray-30 shadow-sm px-4 py-8 flex items-center justify-between'>
                     <div>
                         <p className='font-bold text-gray-500'>
                             FF-9281
@@ -178,7 +178,7 @@ export const Cases = () => {
                             <p className='text-white bg-red-500 rounded-full px-4 py-1'>
                                 Exception
                             </p>
-                            <p className='font-semibold  rounded-full shadow-lg px-4 py-1'>
+                            <p className='font-semibold  rounded-full shadow-sm border-2 border-gray-30 px-4 py-1'>
                                 2h 15m
                             </p>
                         </div>

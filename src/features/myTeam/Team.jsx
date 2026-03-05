@@ -1,14 +1,14 @@
 import React from 'react'
-import image from '../assets/images.webp'
+import image from '../../assets/images.webp'
 const Team = () => {
   return (
     <div className='flex flex-col gap-5 p-4 '>
         <div className='flex items-center justify-between'>
             <div>
-                  <p className='font-bold text-lg'>
+                  <p className='font-bold text-lg xl:text-xl'>
                    Manager Dashboard
                   </p>
-                  <p className='font-semibold text-gray-500 text-left'>
+                  <p className='font-semibold text-gray-500 text-left xl:text-lg'>
                     Monitor your team's hiring pipeline and pending approvals.
                   </p>
             </div>
@@ -17,7 +17,7 @@ const Team = () => {
             </button>
         </div>
          <div className='grid grid-cols-2 lg:grid-cols-4 gap-3'>
-                <div className='p-10 flex flex-col gap-3 rounded-md shadow-md'>
+                <div className='p-10 flex flex-col gap-3 rounded-md border-2 broder-gray-30 shadow-sm'>
                     <p className='text-gray-500 font-bold'>
                         TEAM ONBOARDING
                     </p>
@@ -25,7 +25,7 @@ const Team = () => {
                         12
                     </p>
                 </div>
-                <div className='p-10 flex flex-col gap-3 rounded-md shadow-md'>
+                <div className='p-10 flex flex-col gap-3 rounded-md border-2 broder-gray-30 shadow-sm'>
                     <p className='text-gray-500 font-bold'>
                         Pending Approvals
                     </p>
@@ -33,7 +33,7 @@ const Team = () => {
                         04
                     </p>
                 </div>
-                <div className='p-10 flex flex-col gap-3 rounded-md shadow-md'>
+                <div className='p-10 flex flex-col gap-3 rounded-md border-2 broder-gray-30 shadow-sm'>
                     <p className='text-gray-500 font-bold'>
                         AT RISK CASES
                     </p>
@@ -41,7 +41,7 @@ const Team = () => {
                         02
                     </p>
                 </div>
-                <div className='p-10 flex flex-col gap-3 rounded-md shadow-md'>
+                <div className='p-10 flex flex-col gap-3 rounded-md border-2 broder-gray-30 shadow-sm'>
                     <p className='text-gray-500 font-bold'>
                         COMPLETED (MTD)
                     </p>
@@ -51,7 +51,7 @@ const Team = () => {
                 </div>
          </div>
          <div className='flex gap-5'>
-             <div className='flex flex-col gap-5 p-5 w-[50%] justify-center'>
+             <div className='flex flex-col gap-5 p-5 w-[50%] justify-start rounded-md border-2 broder-gray-30 shadow-sm'>
                    <div className='flex justify-between items-center'>
                     <div className='flex gap-2 items-center'>
                        <p className='font-bold text-lg'>
@@ -64,7 +64,7 @@ const Team = () => {
                          Sort:Latest
                        </p>
                    </div>
-                 <div className='rounded-md shadow-md p-5 flex justify-between border-l-4 border-blue-500'>
+                 <div className='rounded-md border-2 broder-gray-30 shadow-sm p-5 flex justify-between border-l-4 border-blue-500'>
                     <div className='flex gap-3 '>
                         <img src={image} className='w-[60px] h-[80%] rounded-full object-cover'/>
                         <div className='flex flex-col gap-2'>
@@ -88,7 +88,7 @@ const Team = () => {
                         FF-1024
                     </p>
                 </div> 
-                 <div className='rounded-md shadow-md p-8 flex justify-between'>
+                 <div className='rounded-md border-2 broder-gray-30 shadow-sm p-8 flex justify-between'>
                     <div className='flex gap-3 '>
                         <img src={image} className='w-[60px] h-[80%] rounded-full object-cover'/>
                         <div className='flex flex-col gap-2'>
@@ -112,7 +112,7 @@ const Team = () => {
                         FF-1024
                     </p>
                 </div> 
-                <div className='rounded-md shadow-md p-8 flex justify-between'>
+                <div className='rounded-md border-2 broder-gray-30 shadow-sm p-8 flex justify-between'>
                     <div className='flex gap-3 '>
                         <img src={image} className='w-[60px] h-[80%] rounded-full object-cover'/>
                         <div className='flex flex-col gap-2'>
@@ -136,7 +136,7 @@ const Team = () => {
                         FF-1024
                     </p>
                 </div> 
-                <div className='rounded-md shadow-md p-8 flex justify-between'>
+                <div className='rounded-md border-2 broder-gray-30 shadow-sm p-8 flex justify-between'>
                     <div className='flex gap-3 '>
                         <img src={image} className='w-[60px] h-[80%] rounded-full object-cover'/>
                         <div className='flex flex-col gap-2'>
@@ -161,7 +161,7 @@ const Team = () => {
                     </p>
                 </div> 
              </div>
-             <div className='flex flex-col gap-4 p-5 rounded-md shadow-md w-[50%]'>
+             <div className='flex flex-col gap-4 p-5 rounded-md border-2 broder-gray-30 shadow-sm w-[50%]'>
                    <div className='flex justify-between items-center border-b-2 p-4'>
                        <div className='flex gap-5 items-center'>
                            <img src={image} className='w-[100px] h-[100px] rounded-full object-cover'/>
@@ -184,7 +184,7 @@ const Team = () => {
                        </div>
                    </div>
                   <div className='flex gap-3'>
-                      <div className='flex flex-col gap-1 rounded-md shadow-md bg-gray-100 w-[50%] p-10'>
+                      <div className='flex flex-col gap-1 rounded-md border-2 broder-gray-30 shadow-sm bg-gray-100 w-[50%] p-10'>
                         <p className='font-bold text-gray-500'>
                             Currennt Status
                         </p>
@@ -192,7 +192,7 @@ const Team = () => {
                             Technical Review
                         </p>
                       </div>
-                      <div className='flex flex-col gap-1 rounded-md shadow-md bg-gray-100 w-[50%] p-10'>
+                      <div className='flex flex-col gap-1 rounded-md border-2 broder-gray-30 shadow-sm bg-gray-100 w-[50%] p-10'>
                         <p className='font-bold text-gray-500'>
                             Pending Reequirement
                         </p>
@@ -222,13 +222,13 @@ const Team = () => {
                     <p className='font-bold text-lg'>
                         Add Decision Comments
                     </p>
-                    <textarea placeholder='Specify reasons for approval/rejection or request additional info' className='w-full min-h-[150px] text-gray-500 rounded-md shadow-md p-5 font-bold truncate' rows={5}/>
+                    <textarea placeholder='Specify reasons for approval/rejection or request additional info' className='w-full min-h-[150px] text-gray-500 rounded-md border-2 broder-gray-30 shadow-sm p-5 font-bold truncate' rows={5}/>
                 </div>
                 <div className='font-bold flex gap-5'>
                     <button className='border-2 border-red-500 shadow-sm shadow-red-500 px-12 py-4 rounded-md w-[30%] text-red-500 '>
                         Reject Case
                     </button>
-                    <button className='shadow-md px-12 py-4 rounded-md w-[30%] text-gray-500 '>
+                    <button className='border-2 broder-gray-30 shadow-sm px-12 py-4 rounded-md w-[30%] text-gray-500 '>
                         Request Clarification
                     </button>
                     <button className=' px-12 py-4 rounded-md w-[30%] bg-blue-500 text-white '>

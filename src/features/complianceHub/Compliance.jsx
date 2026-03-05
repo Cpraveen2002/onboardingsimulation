@@ -1,17 +1,21 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { IoIosSearch } from "react-icons/io";
 import { CiFilter } from "react-icons/ci";
-import image from'../assets/images.webp'
+import image from'../../assets/images.webp'
 import { GoClock } from "react-icons/go";
+import Documentsrequire from './Documentsrequire';
+import Aiprofile from './Aiprofile';
+import Audit from './Audit';
 const Compliance = () => {
+    const[complianceTab, setComplianceTab] = useState("documenttab");
   return (
     <div className='flex flex-col gap-4'>
        <div className='flex  justify-between'>
             <div>
-                <p className='font-bold text-lg'>
+                <p className='font-bold text-lg xl:text-xl'>
                     Compliance Hub
                 </p>
-                <p className='font-semibold text-gray-500'>
+                <p className='font-semibold text-gray-500 text-left xl:text-lg'>
                     Monitor candidate risk profiles and validate onboardinng documentation.
                 </p>
             </div>
@@ -58,7 +62,7 @@ const Compliance = () => {
                 </p>
             </div>
         </div>
-        <div className='flex gap-4'>
+        <div className='flex gap-4 items-start'>
             <div className='flex flex-col gap-3 border-2 border-gray-30 rounded-md p-5 w-[40%] shadow-sm'>
                 <div className='flex justify-between items-center'>
                     <p className='font-bold text-lg xl:text-xl flex gap-3'>
@@ -250,17 +254,50 @@ const Compliance = () => {
                     </div>
                 </div>
                 <div className='flex justify-between w-full border-b-2 border-gray-30'>
-                      <button className='w-[30%] font-bold xl:text-lg pb-5 border-b-2 border-blue-400
-                      '>
+                      <button className={`w-[30%] font-bold xl:text-lg pb-5 transition-all ${complianceTab === "documenttab" ? 'font-bold border-b-4 border-blue-400 text-black text-xl ' : ' font-semibold'}`}
+                      onClick={()=>setComplianceTab("documenttab")}
+                      >
                          Required Documents
                       </button>
-                      <button className='w-[30%] font-bold xl:text-lg pb-5'>
+                      <button className={`w-[30%] font-bold xl:text-lg pb-5 transition-all ${complianceTab === "aiprofile" ? 'font-bold border-b-4 border-blue-400 text-black text-xl ' : ' font-semibold'}`}
+                       onClick={()=>setComplianceTab("aiprofile")}>
                         AI Risk Profile
                       </button>
-                      <button className='w-[30%] font-bold xl:text-lg pb-5'>
+                      <button className={`w-[30%] font-bold xl:text-lg pb-5 transition-all ${complianceTab === "audit" ? 'font-bold border-b-4 border-blue-400 text-black text-xl ' : ' font-semibold'}`}
+                       onClick={()=>setComplianceTab("audit")}>
                         Audit Timeline
                       </button>
                 </div>
+                 <div className='p-5'>
+                    {complianceTab === "documenttab" && <Documentsrequire/>}
+                    {complianceTab === 'aiprofile' && <Aiprofile/>}
+                    {complianceTab === 'audit' && <Audit/>}
+                 </div>
+                 <div className='flex flex-col gap-4 p-5 border-b-2'>
+                    <p className='font-bold text-lg'>
+                       Internal Compliance Notes
+                    </p>
+                     <textarea placeholder='Add persistent notes regarding document validity or manual override justifications' 
+                     className='w-full min-h-[150px] text-gray-500 rounded-md shadow-md p-5 font-bold truncate border-2 shadow-sm'
+                      rows={5}/>
+                      <div className='flex justify-end gap-4 items-center
+                      '>
+                          <button className='font-bold text-lg px-5 py-2 border-2 rounded-md shadow-sm'>
+                            Discord Changes
+                          </button>
+                          <button className='font-bold text-lg bg-blue-500 rounded-md px-5 py-2 text-white'>
+                            Save Verification Note
+                          </button>
+                      </div>
+                    </div>
+                 <div className='flex justify-between'>
+                    <button className='border-2 border-red-200 rounded-md px-5 py-2 font-bold text-lg'>
+                         Reject Application
+                    </button>
+                    <button className='border-2 border-gray-30 shadow-sm rounded-md px-5 py-2 font-bold text-lg'>
+                        Approve Compliance Status
+                    </button>
+                 </div>
             </div>
         </div>
     </div>

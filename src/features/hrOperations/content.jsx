@@ -1,6 +1,6 @@
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
-import Dashboard from './Dashboard'
+import Dashboard from './Dashboard.jsx'
 import { Cases } from './Cases.jsx'
 import Details from './Details.jsx'
 import { TbActivityHeartbeat} from "react-icons/tb";
@@ -12,7 +12,7 @@ export const Content = ({setisLoggin}) => {
       navigate('/');
   };
   return (
-    <div className='shadow-md rounded-md flex flex-col w-full px-2 gap-2'>
+    <div className=' flex flex-col w-full px-2 gap-2'>
         <div className='flex justify-between items-center border-b-2 border-gray-30 py-3'>
             <div>
                 <p className='font-bold text-2xl'>

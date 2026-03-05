@@ -43,7 +43,7 @@ const Aiview = () => {
                 </div>
             </div>
         </div>
-        <div className='rounded-md shadow-md bg-gray-100 px-10 py-10 w-[50%] flex flex-col justify-center items-center'>
+        <div className='rounded-md border-2 broder-gray-30 shadow-sm bg-gray-100 px-10 py-10 w-[50%] flex flex-col justify-center items-center'>
             <p className='font-bold text-gray-700'>
                 Case Similarity Vector Visualization
             </p>

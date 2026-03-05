@@ -1,16 +1,16 @@
 import React, { useState } from 'react'
 import { CiClock2 } from "react-icons/ci";
-import image from '../assets/images.webp'
-import Tabs from './Tabs';
+import image from '../../assets/images.webp'
+import Tabs from '../../components/Tabs';
 import Aiview from './Aiview';
-import TimeLine from './timeline';
+import TimeLine from './TimeLine';
 import AuditLog from './AuditLog';
 const Details = () => {
     const [tab, setTab] = useState("aiView");
   return (
-    <div className='p-4 mt-4 shadow-md rounded-md flex flex-col justify-start items-start gap-3'>
+    <div className='p-4 mt-4 flex flex-col justify-start items-start gap-3'>
         <div className='flex gap-3 w-full'>
-            <div className='flex flex-col gap-6 rounded-md shadow-md px-4 py-4 w-[60%]'>
+            <div className='flex flex-col gap-6 rounded-md border-2 broder-gray-30 shadow-sm px-4 py-4 w-[60%] '>
                    <div className='flex items-center w-full justify-between border-b-2 py-2'>
                         <div className='flex gap-2 items-center'>
                         <img src={image} className='w-[100px] h-[80px] object-cover rounded-full'/>
@@ -70,7 +70,7 @@ const Details = () => {
                     </p>
                 </div>
                 <div className='grid grid-cols-2 gap-4 lg:grid-cols-2 mx-5 border-b-4 py-5 '>
-                    <div className='flex justify-between rounded-md shadow-md items-center p-5'>
+                    <div className='flex justify-between rounded-md border-2 broder-gray-30 shadow-sm items-center p-5'>
                         <p className='font-semibold'>
                             ID Proof (Passport)
                         </p>
@@ -78,15 +78,15 @@ const Details = () => {
                             Verified
                         </p>
                     </div>
-                    <div className='flex justify-between rounded-md shadow-md items-center p-5'>
+                    <div className='flex justify-between rounded-md border-2 broder-gray-30 shadow-sm items-center p-5'>
                         <p className='font-semibold'>
                            University Transcripts
                         </p>
-                        <p className='font-semibold rounded-full px-4 py-1 bg-blue-100'>
+                        <p className='font-semibold rounded-full px-4 py-1 bg-blue-100 shadow-sm'>
                             Pending Approval
                         </p>
                     </div>
-                    <div className='flex justify-between rounded-md shadow-md items-center p-5'>
+                    <div className='flex justify-between rounded-md border-2 broder-gray-30 shadow-sm items-center p-5'>
                         <p className='font-semibold'>
                             Conflict of Interest Form
                         </p>
@@ -94,7 +94,7 @@ const Details = () => {
                             missing
                         </p>
                     </div>
-                    <div className='flex justify-between rounded-md shadow-md items-center p-5'>
+                    <div className='flex justify-between rounded-md border-2 broder-gray-30 shadow-sm items-center p-5'>
                         <p className='font-semibold'>
                            Employment Contract
                         </p>
@@ -107,10 +107,10 @@ const Details = () => {
                     <button className='bg-blue-500 p-5 rounded-md text-white font-bold w-[32%]'>
                         Advance to Next Stage
                     </button>
-                    <button className='font-bold p-5 w-[32%] rounded-md shadow-md'>
+                    <button className='font-bold p-5 w-[32%] rounded-md border-2 broder-gray-30 shadow-sm'>
                         Send Reminder
                     </button>
-                    <button className='p-5 rounded-md shadow-md w-[32%] font-bold'>
+                    <button className='p-5 rounded-md border-2 broder-gray-30 shadow-sm w-[32%] font-bold'>
                         Request Document
                     </button>
                 </div>
@@ -118,7 +118,7 @@ const Details = () => {
                   Trigger Exception
                </button>
             </div>
-            <div className='flex flex-col gap-8 rounded-md shadow-md p-5 w-[40%]'>
+            <div className='flex flex-col gap-8 rounded-md border-2 broder-gray-30 shadow-sm p-5 w-[40%]'>
                  <div className='flex flex-col gap-1'>
                      <p className='font-bold'>
                         Governance Controls
@@ -203,7 +203,7 @@ const Details = () => {
                  </div>
             </div>
         </div>
-        <div className='rounded-md w-full shadow-md p-2'>
+        <div className='rounded-md w-full border-2 broder-gray-30 shadow-sm p-2'>
          <Tabs tab={tab} setTab={setTab}/>
         {tab === 'aiView'  && <Aiview/>}
         {tab === 'timeline' && <TimeLine/>}
